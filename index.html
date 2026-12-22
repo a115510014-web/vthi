@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>傳說對決｜a115510014</title>
+  <meta name="description" content="《傳說對決》英雄介紹、限定造型商品與活動聯絡資訊，收錄納克羅斯、亥犽、拉維爾與乾元仙境等精選內容。" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="https://a115510014-web.github.io/thi06/images/logo2.jpg" alt="Logo" width="46" height="46" />
+          <span class="fw-bold text-info">傳說對決</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="index.html" role="button" data-bs-toggle="dropdown">首頁</a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#a1">納克羅斯</a></li>
+                <li><a class="dropdown-item" href="#a2">亥犽（Hayate）</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="shop.html">商品</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">聯絡</a>
+            </li>
+          </ul>
+          <form class="d-flex" action="shop.html" method="get">
+            <input name="q" class="form-control form-control-sm me-2 bg-dark text-white border-info" type="search" placeholder="搜尋商品或英雄..." />
+            <button class="btn btn-outline-info btn-sm" type="submit">搜尋</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <!-- Carousel -->
+    <div id="heroCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://a115510014-web.github.io/thi06/images/m3.jpg" class="d-block w-100" alt="Banner 3" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://a115510014-web.github.io/thi06/images/m2.jpg" class="d-block w-100" alt="Banner 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="https://a115510014-web.github.io/thi06/images/m1.jpg" class="d-block w-100" alt="Banner 1" />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- 納克羅斯 -->
+    <div id="a1" class="row align-items-center g-4 mb-5 card-cyber p-4">
+      <div class="col-md-6">
+        <h1 class="text-info fw-bold mb-3">納克羅斯</h1>
+        <p class="lead text-light">這是《傳說對決》中的英雄納克羅斯，採用未來科技風格的造型，搭配藍色與紫色的霓虹燈光。背景是一座充滿科技感的未來城市，展現出速度感、力量與神祕感。</p>
+        <a href="shop.html" class="btn btn-neon mt-2">前往查看限定造型</a>
+      </div>
+      <div class="col-md-6">
+        <img src="https://a115510014-web.github.io/thi06/images/o1.jpg" alt="納克羅斯" class="hero-img" />
+      </div>
+    </div>
+
+    <!-- 活動資訊表與地圖 -->
+    <div class="row g-4 mb-5 align-items-stretch">
+      <div class="col-md-6">
+        <div class="card-cyber p-4 h-100">
+          <h3 class="text-warning mb-3"><i class="bi bi-calendar-event me-2"></i>活動資訊</h3>
+          <table class="table table-cyber mb-0">
+            <tbody>
+              <tr><th>日期</th><td>2026年10月1日</td></tr>
+              <tr><th>時間</th><td>09:00 ~ 12:00</td></tr>
+              <tr><th>地點</th><td>實踐大學 高雄校區</td></tr>
+              <tr>
+                <th>交通方式</th>
+                <td>
+                  旗山轉運站搭公車約15分鐘即可到達學校<br />
+                  <a href="https://maps.app.goo.gl/m7Y5WPyGjfxBxnje7" target="_blank" class="text-info">開啟 Google Map 導航</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card-cyber p-2 h-100">
+          <iframe
+            src="https://maps.google.com/maps?q=實踐大學高雄校區&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="100%" style="border:0; min-height:260px; border-radius:10px;" allowfullscreen loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- 亥犽 -->
+    <div id="a2" class="row align-items-center g-4 mb-5 card-cyber p-4 flex-md-row-reverse">
+      <div class="col-md-6">
+        <h2 class="text-info fw-bold mb-3">亥犽（Hayate）</h2>
+        <p class="lead text-light">這是《傳說對決》中的英雄亥犽，穿著帥氣的白色服裝，戴著白色高帽，搭配飄逸的披風，展現出神祕、優雅又自信的氣質。背景是一座充滿科技感的夜晚城市，整體畫面非常帥氣。</p>
+      </div>
+      <div class="col-md-6">
+        <img src="https://a115510014-web.github.io/thi06/images/o2.jpg" alt="亥犽" class="hero-img" />
+      </div>
+    </div>
+
+    <!-- 比賽與影片 -->
+    <div class="row g-4 align-items-center card-cyber p-4">
+      <div class="col-md-5">
+        <h3 class="text-warning mb-3"><i class="bi bi-trophy me-2"></i>精采比賽影片</h3>
+        <ol class="list-group list-group-numbered list-group-flush">
+          <li class="list-group-item bg-transparent text-light border-secondary">
+            <a href="https://youtu.be/MlAuaYVTcVY?si=pbwYv9rzj7waGjkG" target="_blank" class="text-info text-decoration-none">比賽回顧 1</a>
+          </li>
+          <li class="list-group-item bg-transparent text-light border-secondary">
+            <a href="https://youtu.be/_XWG589dLUE?si=84vCm_-JN1NK42ik" target="_blank" class="text-info text-decoration-none">比賽回顧 2</a>
+          </li>
+          <li class="list-group-item bg-transparent text-light border-secondary">
+            <a href="https://youtu.be/40_-3XgbDgg?si=M8OaQaVaIJG0xBFn" target="_blank" class="text-info text-decoration-none">比賽回顧 3</a>
+          </li>
+        </ol>
+      </div>
+      <div class="col-md-7">
+        <video src="https://a115510014-web.github.io/thi06/video/abc.mp4" controls class="w-100 rounded-3 border border-info"></video>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 mt-5 text-center">
+    <div class="container">
+      <h5 class="text-warning fw-bold mb-3">傳說對決</h5>
+      <ul class="list-inline mb-3">
+        <li class="list-inline-item mx-2"><a href="index.html" class="text-light text-decoration-none">首頁</a></li>
+        <li class="list-inline-item mx-2"><a href="shop.html" class="text-light text-decoration-none">商品</a></li>
+        <li class="list-inline-item mx-2"><a href="contact.html" class="text-light text-decoration-none">聯絡</a></li>
+      </ul>
+      <div class="mb-3 fs-5">
+        <a href="#" class="text-info mx-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-info mx-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-info mx-2"><i class="bi bi-twitter-x"></i></a>
+      </div>
+      <p class="small text-secondary mb-0">&copy; 2026 <a href="mailto:a115510014@gm7.usc.edu.tw" class="text-secondary">a115510014@gm7.usc.edu.tw</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
